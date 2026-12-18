@@ -1,0 +1,25 @@
+Native Update License
+
+Copyright (c) 2024-2026 Ahsan Mahmood. All rights reserved.
+
+This license applies to the native-update package from version 4.1.2 onward. Versions published before
+4.1.2 remain available under the license they were published with.
+
+1. Use. You may install the native-update package and use it, without charge, inside applications you
+   build and distribute, to receive updates from the Native Update service
+   (https://nativeupdate.aoneahsan.com) under a Native Update account and plan, or from a server you
+   operate that implements the update contract documented at https://nativeupdate-docs.aoneahsan.com.
+
+2. Restrictions. You may not sell, sublicense, or redistribute the package or any part of it on its own
+   or as part of a library, SDK, or service that offers over-the-air update delivery to others; publish
+   a modified copy of it; or remove this notice. Shipping the package inside your own application
+   binaries and web bundles, as step 1 describes, is not redistribution under this section.
+
+3. The service. Use of the Native Update service, dashboard, API, and CLI is governed by the Terms of
+   Service at https://nativeupdate.aoneahsan.com/terms.
+
+4. No warranty. THE PACKAGE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+   INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+   NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES
+   OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
+   CONNECTION WITH THE PACKAGE OR THE USE OR OTHER DEALINGS IN THE PACKAGE.
